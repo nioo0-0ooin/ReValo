@@ -162,48 +162,6 @@ This creates a bridge between **waste management, recycling, resource recovery, 
 
 ---
 
-## 📈 Roadmap
-
-### Phase 1 — Foundation & Prototype
-- [x] Define the ReValo concept
-- [x] Establish the Waste-to-Wealth direction
-- [x] Begin dataset development
-- [x] Develop an initial prototype
-- [x] Begin AI/ML experimentation
-- [ ] Improve prediction reliability
-- [ ] Document model performance
-
-### Phase 2 — Validation
-- [ ] Expand the dataset
-- [ ] Improve data quality
-- [ ] Test multiple approaches
-- [ ] Analyze failure cases
-- [ ] Conduct real-world validation
-- [ ] Establish meaningful performance benchmarks
-
-### Phase 3 — Resource Intelligence Platform
-- [ ] Develop a resource-intelligence engine
-- [ ] Expand resource classification
-- [ ] Introduce resource valuation
-- [ ] Develop recovery/reuse recommendations
-- [ ] Build a data visualization/dashboard layer
-
-### Phase 4 — Resource Network
-- [ ] Map recoverable resources
-- [ ] Connect resource sources with recovery pathways
-- [ ] Explore industry/recycler integration
-- [ ] Develop regional resource intelligence
-- [ ] Pilot the system in real-world environments
-
-### Phase 5 — Scale
-- [ ] Expand beyond individual waste streams
-- [ ] Regional deployment
-- [ ] Multi-location resource mapping
-- [ ] Industry partnerships
-- [ ] International expansion
-
----
-
 ## 🧪 Experiments & Learning
 
 ReValo is being developed through experimentation rather than assuming that the first model will work perfectly.
